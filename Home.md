@@ -1,5 +1,5 @@
 ## Prerequisite:
-jdk8, maven 3.3.X, postman chrome plugin (for testing)
+jdk8, maven 3.3.X
 
 ## Setup :
 * Checkout/download code.
