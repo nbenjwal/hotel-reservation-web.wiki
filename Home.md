@@ -12,6 +12,7 @@ jdk8, maven 3.3.X, postman chrome plugin (for testing)
   `java -jar hotel-reservation-web-0.0.1-SNAPSHOT.jar`
 
 ## Access :
+
 **App : **
 http://localhost:8080/
 
